@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.set_page_config(page_title="Shipping Calculator", page_icon="🤖")
+st.set_page_config(page_title="Shipping Calculator", page_icon="")
 
 st.header("Shipping Calculator")
 item_cost = 0
