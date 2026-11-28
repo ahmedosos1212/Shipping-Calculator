@@ -1,6 +1,6 @@
-# from project_1.pdf_smart_processor import key
-from ast import Tuple
 import streamlit as st
+
+st.set_page_config(page_title="Shipping Calculator", page_icon="")
 
 st.header("Shipping Calculator")
 item_cost = 0
